@@ -12,7 +12,7 @@
 The panel itself is made of 3 different types of pieces.
 
 - The "backing" / backlight
-![](https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipMPzLSjtGvnuSh-6L49ZQ8l46QGG7yHJzeCxpSy?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn)
+![alttext](https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipMPzLSjtGvnuSh-6L49ZQ8l46QGG7yHJzeCxpSy?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn)
 
 This makes up most of the actual "panel".  They print in tiles and you glue them together to make a panel that is the size you want.
 
