@@ -1,0 +1,1 @@
+Base wiki page
