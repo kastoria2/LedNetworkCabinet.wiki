@@ -18,7 +18,7 @@ This makes up most of the actual "panel".  They print in tiles and you glue them
 
 - The hexagon inserts
 ![](https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipOa2Lt7UO8ESNzwIdeOb6L1g2BR6XoAb9fF-q4e?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn)
-https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipOIjmRkTLy23BjVlgtWpwzxU7VM9meUNlpIpwMq?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn
+![](https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipM4clxsJU0P8M3YU7HNJiA2_yvh6g0oUT7arV6F?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn)
 
 These insert into the holes in the panels to finish off the front of the panel itself.
 
