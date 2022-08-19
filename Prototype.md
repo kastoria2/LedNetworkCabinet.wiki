@@ -17,8 +17,9 @@ The panel itself is made of 3 different types of pieces.
 
 This makes up most of the actual "panel".  They print in tiles and you glue them together to make a panel that is the size you want.
 
+<a href="media/prototype/backplane.jpg">
 <img src="media/prototype/backplane.jpg" width=500/>
-
+</a>
 
 - The hexagon inserts
 
