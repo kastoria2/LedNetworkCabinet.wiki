@@ -12,23 +12,26 @@
 The panel itself is made of 3 different types of pieces.
 
 - The "backing" / backlight
-![](https://drive.google.com/uc?export=view&id=1jrixtFbYmt6zJzIqvfNWnOiTuTEvDHXb|width=100)
+<img src="https://drive.google.com/uc?export=view&id=1jrixtFbYmt6zJzIqvfNWnOiTuTEvDHXb" width=500/>
 
 This makes up most of the actual "panel".  They print in tiles and you glue them together to make a panel that is the size you want.
 
 - The hexagon inserts
-![](https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipOa2Lt7UO8ESNzwIdeOb6L1g2BR6XoAb9fF-q4e?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn)
-![](https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipM4clxsJU0P8M3YU7HNJiA2_yvh6g0oUT7arV6F?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn)
+<img src="https://drive.google.com/uc?export=view&id=1jarnYUWxuSf0Ge4zw6Vb1DSKGfK7ZuDP" width=500/>
+<img src="https://drive.google.com/uc?export=view?id=1jk4NBsLDF-02nVP9wUEl3RUSmhx2uo5n" width=500/>
 
 These insert into the holes in the panels to finish off the front of the panel itself.
 
 - The connectors
-![](https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipMY8jmlGMSLLt6S6Mi-794tykySAmIWBGVM8mq-?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn)
-![](https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipMJg0SnQ7zOEafabVFw0vBJIXlMz8zMFJjqCnSc?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn)
+<img src="https://drive.google.com/uc?export=true&id=1jrDUd6sVRYN6OSci-8tvkzbYV0-baPwQ" width=500/>
 
 These are 'lego brick' looking tabs.  They are used to anchor two 'backing' panels together so they stay flat.
 
-![](https://photos.google.com/share/AF1QipP2UQfCjJFgrulquJPOO2a3P5-KsdOi0WhtpHODo2escfAfIo2hN9IA4qfp_s_qfg/photo/AF1QipM4clxsJU0P8M3YU7HNJiA2_yvh6g0oUT7arV6F?key=a3JFTHNNRVQtSklzakFGUVBXZEVOWVRsV2NDUkdn)
+<img src="https://drive.google.com/uc?export=view&id=1k-vCh_ChDiYaGYM0NyiQ8aSWf-AMvlrc" width=500/>
+
+You can then form rows and columns.
+
+<img src="https://drive.google.com/uc?export=view&id=1jsyNB9ihDtJMbfewTQDwF8jqXtTl7rPm" width=500/>
 
 # Electronics
 
