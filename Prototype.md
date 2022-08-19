@@ -17,18 +17,18 @@ The panel itself is made of 3 different types of pieces.
 This makes up most of the actual "panel".  They print in tiles and you glue them together to make a panel that is the size you want.
 
 - The hexagon inserts
+These insert into the holes in the panels to finish off the front of the panel itself.
 <img src="media/prototype/hexagon_insert_top.jpg" width=500/>
 <img src="media/prototype/hexagon_insert_bottom.jpg" width=500/>
 
-These insert into the holes in the panels to finish off the front of the panel itself.
 
 - The connectors
-<img src="media/prototype/connector.jpg" width=500/>
-
 These are 'lego brick' looking tabs.  They are used to anchor two 'backing' panels together so they stay flat.
+<img src="media/prototype/connector.jpg" width=500/>
 <img src="media/prototype/backplane_connected.jpg" width=500/>
 
-You can then form rows and columns.
+You connect the tiles to form rows and columns.
+
 <img src="media/prototype/backplane_row.jpg" width=500/>
 
 # Electronics
