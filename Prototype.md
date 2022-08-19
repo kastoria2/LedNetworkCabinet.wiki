@@ -12,18 +12,23 @@
 The panel itself is made of 3 different types of pieces.
 
 - The "backing" / backlight
-<img src="media/prototype/backplane.jpg" width=500/>
 
 This makes up most of the actual "panel".  They print in tiles and you glue them together to make a panel that is the size you want.
 
+<img src="media/prototype/backplane.jpg" width=500/>
+
+
 - The hexagon inserts
+
 These insert into the holes in the panels to finish off the front of the panel itself.
+
 <img src="media/prototype/hexagon_insert_top.jpg" width=500/>
 <img src="media/prototype/hexagon_insert_bottom.jpg" width=500/>
 
-
 - The connectors
+
 These are 'lego brick' looking tabs.  They are used to anchor two 'backing' panels together so they stay flat.
+
 <img src="media/prototype/connector.jpg" width=500/>
 <img src="media/prototype/backplane_connected.jpg" width=500/>
 
