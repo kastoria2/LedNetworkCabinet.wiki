@@ -12,7 +12,7 @@
 The panel itself is made of 3 different types of pieces.
 
 - The "backing" / backlight
-<img src="https://drive.google.com/uc?export=view&id=1jrixtFbYmt6zJzIqvfNWnOiTuTEvDHXb" width=500/>
+[[https://github.com/kastoria2/LedNetworkCabinet.wiki/blob/main/img/octocat.png|alt=octocat]]
 
 This makes up most of the actual "panel".  They print in tiles and you glue them together to make a panel that is the size you want.
 
