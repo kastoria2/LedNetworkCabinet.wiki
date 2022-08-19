@@ -17,22 +17,19 @@ The panel itself is made of 3 different types of pieces.
 This makes up most of the actual "panel".  They print in tiles and you glue them together to make a panel that is the size you want.
 
 - The hexagon inserts
-<img src="https://drive.google.com/uc?export=view&id=1jarnYUWxuSf0Ge4zw6Vb1DSKGfK7ZuDP" width=500/>
-<img src="https://drive.google.com/uc?export=view&id=1jk4NBsLDF-02nVP9wUEl3RUSmhx2uo5n" width=500/>
+<img src="media/prototype/hexagon_insert_top.jpg" width=500/>
+<img src="media/prototype/hexagon_insert_bottom.jpg" width=500/>
 
 These insert into the holes in the panels to finish off the front of the panel itself.
-![backplane](https://user-images.githubusercontent.com/7130474/185639112-adcf7231-2c9a-4a33-afa1-a7dc564cc8c1.jpg)
 
 - The connectors
-<img src="https://drive.google.com/uc?export=view&id=1jrDUd6sVRYN6OSci-8tvkzbYV0-baPwQ" width=500/>
+<img src="media/prototype/connector.jpg" width=500/>
 
 These are 'lego brick' looking tabs.  They are used to anchor two 'backing' panels together so they stay flat.
-
-<img src="https://drive.google.com/uc?export=view&id=1k-vCh_ChDiYaGYM0NyiQ8aSWf-AMvlrc" width=500/>
+<img src="media/prototype/backplane_connected.jpg" width=500/>
 
 You can then form rows and columns.
-
-<img src="https://drive.google.com/uc?export=view&id=1jsyNB9ihDtJMbfewTQDwF8jqXtTl7rPm" width=500/>
+<img src="media/prototype/backplane_row.jpg" width=500/>
 
 # Electronics
 
