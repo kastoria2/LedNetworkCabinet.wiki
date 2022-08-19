@@ -12,7 +12,7 @@
 The panel itself is made of 3 different types of pieces.
 
 - The "backing" / backlight
-![](/media/prototype/backplane.jpg)
+![](media/prototype/backplane.jpg)
 
 This makes up most of the actual "panel".  They print in tiles and you glue them together to make a panel that is the size you want.
 
