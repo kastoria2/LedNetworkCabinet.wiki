@@ -58,6 +58,7 @@ There is no precompiled firmware for the board.  The Arduino IDE sketch is in th
 - I glued the entire "backing" panels together to create a panel about 2 feet x 2 feet (See [Assembly](#Assembly))
 - I inserted all my "hexagon inserts" into the panel and used some hot glue to secure them to the panel.
 <img src="media/prototype/hot_glue_application.jpg" width=500/>
+
 - I used some "JB Weld" epoxy to glue some square dowels along the 4 edges of the printed panel.
   - This gave the panel some extra structural strength
   - This also gave a good place to add a hook for hanging the panel
@@ -69,6 +70,7 @@ There is no precompiled firmware for the board.  The Arduino IDE sketch is in th
     - You mount them on the back, so if the panel is face down the "top right" corner is where you start.
   - The strip just zig-zags back-and-forth for each row
 <img src="media/prototype/wired_rows.jpg" width=500/>
+
 - "Cabinet"
   - I added some [Shelf L-brakets](https://www.homedepot.com/p/Everbilt-8-in-x-10-in-White-Shelf-Bracket-15252/202034282?source=shoppingads&locale=en-US&&mtc=SHOPPING-CM-CML-GGL-D25H-025_004_BUILDER_HARD-NA-Kwikset-NA-Smart-2998718-NA-NA-NA-NBR-NA-NA-NA-BuildersHardware_PL1&cm_mmc=SHOPPING-CM-CML-GGL-D25H-025_004_BUILDER_HARD-NA-Kwikset-NA-Smart-2998718-NA-NA-NA-NBR-NA-NA-NA-BuildersHardware_PL1-71700000097018949-58700007901752696-92700071840655411&gclid=CjwKCAjw6fyXBhBgEiwAhhiZsnWf1H-IfmHSBjDYQ5eew4-MSksgoSaBnngT6u2fEUrx0g6bDAFZMxoCl8UQAvD_BwE&gclsrc=aw.ds) to my wall.
   - The panel just hangs off the front of that 'shelf'.
