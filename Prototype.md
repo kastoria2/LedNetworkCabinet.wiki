@@ -18,12 +18,12 @@ This makes up most of the actual "panel".  They print in tiles and you glue them
 
 - The hexagon inserts
 <img src="https://drive.google.com/uc?export=view&id=1jarnYUWxuSf0Ge4zw6Vb1DSKGfK7ZuDP" width=500/>
-<img src="https://drive.google.com/uc?export=view?id=1jk4NBsLDF-02nVP9wUEl3RUSmhx2uo5n" width=500/>
+<img src="https://drive.google.com/uc?export=view&id=1jk4NBsLDF-02nVP9wUEl3RUSmhx2uo5n" width=500/>
 
 These insert into the holes in the panels to finish off the front of the panel itself.
 
 - The connectors
-<img src="https://drive.google.com/uc?export=true&id=1jrDUd6sVRYN6OSci-8tvkzbYV0-baPwQ" width=500/>
+<img src="https://drive.google.com/uc?export=view&id=1jrDUd6sVRYN6OSci-8tvkzbYV0-baPwQ" width=500/>
 
 These are 'lego brick' looking tabs.  They are used to anchor two 'backing' panels together so they stay flat.
 
