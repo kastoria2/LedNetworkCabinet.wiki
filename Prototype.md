@@ -55,7 +55,7 @@ There is no precompiled firmware for the board.  The Arduino IDE sketch is in th
 
 # Physical Assembly
 
-- I glued the entire "backing" panels together to create a panel about 2 feet x 2 feet
+- I glued the entire "backing" panels together to create a panel about 2 feet x 2 feet (See [Assembly](#Assembly))
 - I inserted all my "hexagon inserts" into the panel and used some hot glue to secure them to the panel.
 <img src="media/prototype/hot_glue_application.jpg" width=500/>
 - I used some "JB Weld" epoxy to glue some square dowels along the 4 edges of the printed panel.
