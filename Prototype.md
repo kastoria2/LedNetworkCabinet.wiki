@@ -21,6 +21,7 @@ This makes up most of the actual "panel".  They print in tiles and you glue them
 <img src="https://drive.google.com/uc?export=view&id=1jk4NBsLDF-02nVP9wUEl3RUSmhx2uo5n" width=500/>
 
 These insert into the holes in the panels to finish off the front of the panel itself.
+![backplane](https://user-images.githubusercontent.com/7130474/185639112-adcf7231-2c9a-4a33-afa1-a7dc564cc8c1.jpg)
 
 - The connectors
 <img src="https://drive.google.com/uc?export=view&id=1jrDUd6sVRYN6OSci-8tvkzbYV0-baPwQ" width=500/>
